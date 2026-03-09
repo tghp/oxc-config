@@ -1,0 +1,70 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": [
+    "src/routeTree.gen.ts",
+    "drizzle/**",
+    ".output/**",
+    ".tanstack/**",
+    "lint/**"
+  ],
+  "plugins": ["unicorn", "typescript", "react", "import", "oxc"],
+  "jsPlugins": [
+    "./lint/custom.js",
+    "eslint-plugin-no-relative-import-paths",
+    "@stylistic/eslint-plugin"
+  ],
+  "rules": {
+    "curly": "error",
+    "custom/no-inline-react-props": "error",
+    "@stylistic/semi": ["error", "always"],
+    "@stylistic/member-delimiter-style": [
+      "error",
+      {
+        "multiline": {
+          "delimiter": "semi",
+          "requireLast": true
+        },
+        "singleline": {
+          "delimiter": "semi",
+          "requireLast": false
+        },
+        "multilineDetection": "brackets"
+      }
+    ],
+    "@stylistic/brace-style": ["error", "1tbs"],
+    "@stylistic/padding-line-between-statements": [
+      "error",
+      { "blankLine": "always", "prev": ["const", "let", "var"], "next": "*" },
+      {
+        "blankLine": "any",
+        "prev": ["const", "let", "var"],
+        "next": ["const", "let", "var"]
+      },
+      {
+        "blankLine": "always",
+        "prev": "*",
+        "next": [
+          "return",
+          "throw",
+          "continue",
+          "break",
+          "case",
+          "default",
+          "if",
+          "for",
+          "while",
+          "do",
+          "switch",
+          "try"
+        ]
+      }
+    ],
+    "typescript/consistent-type-definitions": ["error", "type"],
+    "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
+    "unicorn/empty-brace-spaces": "error",
+    "no-relative-import-paths/no-relative-import-paths": [
+      "error",
+      { "prefix": "@", "rootDir": "src" }
+    ]
+  }
+}

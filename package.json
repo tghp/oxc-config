@@ -1,0 +1,16 @@
+{
+  "name": "@tghp/oxc-config",
+  "version": "0.1.0",
+  "description": "Shared TGHP oxc configs",
+  "scripts": {
+    "postinstall": "node ./scripts/postinstall.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@stylistic/eslint-plugin": "^5.7.1",
+    "eslint-plugin-no-relative-import-paths": "^1.6.1"
+  },
+  "packageManager": "pnpm@10.28.0"
+}
