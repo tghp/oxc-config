@@ -1,12 +1,5 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "ignorePatterns": [
-    "src/routeTree.gen.ts",
-    "drizzle/**",
-    ".output/**",
-    ".tanstack/**",
-    "lint/**"
-  ],
   "plugins": ["unicorn", "typescript", "react", "import", "oxc"],
   "jsPlugins": [
     "./lint/custom.js",
