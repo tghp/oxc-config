@@ -1,18 +1,35 @@
 {
   "name": "@tghp/oxc-config",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Shared TGHP oxc configs",
   "keywords": [],
   "author": "",
   "license": "MIT",
+  "files": [
+    ".oxlintrc.json",
+    "oxfmt.mjs",
+    "oxfmt.d.mts",
+    "lint"
+  ],
   "exports": {
-    "./oxlint": {
-      "import": "./oxfmt/index.ts"
-    }
+    "./oxfmt": {
+      "types": "./oxfmt.d.mts",
+      "default": "./oxfmt.mjs"
+    },
+    "./.oxlintrc.json": "./.oxlintrc.json",
+    "./package.json": "./package.json"
   },
   "dependencies": {
     "@stylistic/eslint-plugin": "^5.7.1",
     "eslint-plugin-no-relative-import-paths": "^1.6.1"
+  },
+  "peerDependencies": {
+    "oxfmt": ">=0.57.0"
+  },
+  "peerDependenciesMeta": {
+    "oxfmt": {
+      "optional": true
+    }
   },
   "packageManager": "pnpm@10.28.0"
 }

@@ -1,7 +1,15 @@
+/** @type {import('oxfmt').OxfmtConfig} */
 export default {
   arrowParens: 'avoid',
   ignorePatterns: [
     '*.gen.ts',
+    '**/.agents/**',
+    '**/.claude/**',
+    '**/.next/**',
+    '**/.turbo/**',
+    '**/_generated/**',
+    '**/build/**',
+    '**/coverage/**',
     '**/dist/**',
     '**/docs/**',
     '**/drizzle/**',
@@ -11,6 +19,5 @@ export default {
   sortImports: {},
   sortTailwindcss: {
     functions: ['cn'],
-    stylesheet: 'web/src/styles.css',
   },
-} as const;
+};
